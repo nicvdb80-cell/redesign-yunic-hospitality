@@ -1,7 +1,7 @@
 /* Yunic Dining articles & guides — brings older standalone pages onto the Yunic Hospitality design system */
 :root{--jade:#252420;--bronze:#8A6D4B;--cream:#F7F7F4;--parchment:#EFEFEA;--ink:#252420;--muted:#3B3A35;--line:rgba(41,39,31,.16)}
 html{background:#F7F7F4}
-body{background:#F7F7F4 url("/marble-white-v2.jpg") center/cover no-repeat fixed;color:#3B3A35;font-weight:300;font-size:16px}
+body{background:#F7F7F4 url("/marble-white-v2.webp") center/cover no-repeat fixed;color:#3B3A35;font-weight:300;font-size:16px}
 h1,h2,h3,details summary,.logo{font-family:"Cormorant SC",serif!important;font-weight:400}
 .nav{background:rgba(247,247,244,.92);border-bottom:1px solid rgba(41,39,31,.09)}
 .logo{display:flex;align-items:center;gap:12px;font-size:18px!important;letter-spacing:.14em!important;color:#252420}
@@ -22,3 +22,6 @@ footer a{border-bottom-color:rgba(41,39,31,.25)!important}
 @media(max-width:420px){.logo em{display:none}}
 /* main site nav sits above the page; old minimal nav removed */
 .hero{padding-top:clamp(120px,13vw,160px)}
+
+/* images carry width/height for layout stability; let CSS keep control of display size */
+:where(img[width][height]){height:auto}

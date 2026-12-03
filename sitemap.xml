@@ -1,17 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.yunichospitality.com/</loc><priority>1.0</priority></url>
-  <url><loc>https://www.yunichospitality.com/dive-and-dine</loc><priority>0.9</priority></url>
-  <url><loc>https://www.yunichospitality.com/culinary</loc><priority>0.9</priority></url>
-  
-  <url><loc>https://www.yunichospitality.com/dining</loc><priority>0.9</priority></url>
-  <url><loc>https://www.yunichospitality.com/dining/faq</loc><priority>0.6</priority></url>
-  <url><loc>https://www.yunichospitality.com/dining/private-chef-ubud</loc><priority>0.6</priority></url>
-  <url><loc>https://www.yunichospitality.com/dining/private-chef-canggu</loc><priority>0.6</priority></url>
-  <url><loc>https://www.yunichospitality.com/dining/private-chef-seminyak</loc><priority>0.6</priority></url>
-  <url><loc>https://www.yunichospitality.com/dining/private-chef-uluwatu</loc><priority>0.6</priority></url>
-  <url><loc>https://www.yunichospitality.com/dining/private-chef-nusa-dua</loc><priority>0.6</priority></url>
-  <url><loc>https://www.yunichospitality.com/dining/private-villa-dining-bali</loc><priority>0.6</priority></url>
-  <url><loc>https://www.yunichospitality.com/dining/indonesian-private-dining-bali</loc><priority>0.6</priority></url>
+  <url><loc>https://www.yunichospitality.com/</loc><lastmod>2026-12-03</lastmod><priority>1.0</priority></url>
+  <url><loc>https://www.yunichospitality.com/dive-and-dine</loc><lastmod>2026-12-03</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.yunichospitality.com/culinary</loc><lastmod>2026-12-03</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.yunichospitality.com/dining</loc><lastmod>2026-12-03</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.yunichospitality.com/dining/faq</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.yunichospitality.com/dining/private-chef-ubud</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.yunichospitality.com/dining/private-chef-canggu</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.yunichospitality.com/dining/private-chef-seminyak</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.yunichospitality.com/dining/private-chef-uluwatu</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.yunichospitality.com/dining/private-chef-nusa-dua</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.yunichospitality.com/dining/private-villa-dining-bali</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.yunichospitality.com/dining/indonesian-private-dining-bali</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
 </urlset>
-

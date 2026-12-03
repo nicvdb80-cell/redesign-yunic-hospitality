@@ -769,3 +769,6 @@ h1,h2{text-wrap:balance;overflow-wrap:break-word}
 /* mobile overlay sub-items */
 .menu-overlay a.menu-sub{font-size:clamp(1.25rem,5vw,1.8rem);padding:.7rem 0 .7rem 1.4rem;color:var(--body)}
 .menu-overlay a.menu-sub i{color:var(--gold)}
+
+/* images carry width/height for layout stability; let CSS keep control of display size */
+:where(img[width][height]){height:auto}
