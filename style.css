@@ -772,3 +772,13 @@ h1,h2{text-wrap:balance;overflow-wrap:break-word}
 
 /* images carry width/height for layout stability; let CSS keep control of display size */
 :where(img[width][height]){height:auto}
+
+/* Good to know — Q&A */
+.qa-list{border-top:1px solid var(--line)}
+.qa-list details{border-bottom:1px solid var(--line-soft);padding:1.2rem 0}
+.qa-list summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:1rem;font:400 clamp(1.15rem,1.6vw,1.35rem)/1.35 var(--serif);color:var(--ink)}
+.qa-list summary::-webkit-details-marker{display:none}
+.qa-list summary::after{content:"+";font:300 1.4rem/1 var(--sans);color:var(--gold-deep);transition:transform .3s var(--ease)}
+.qa-list details[open] summary::after{transform:rotate(45deg)}
+.qa-list details p{margin-top:.8rem;color:var(--ink);line-height:1.8;max-width:60ch}
+.qa-list details a{color:var(--ink);border-bottom:1px solid var(--gold)}
