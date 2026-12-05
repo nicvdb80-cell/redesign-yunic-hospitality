@@ -782,3 +782,6 @@ h1,h2{text-wrap:balance;overflow-wrap:break-word}
 .qa-list details[open] summary::after{transform:rotate(45deg)}
 .qa-list details p{margin-top:.8rem;color:var(--ink);line-height:1.8;max-width:60ch}
 .qa-list details a{color:var(--ink);border-bottom:1px solid var(--gold)}
+/* mobile menu: scrollable when taller than the screen; sections land below the fixed bar */
+.menu-overlay{overflow-y:auto;-webkit-overflow-scrolling:touch}
+section[id],footer[id]{scroll-margin-top:72px}

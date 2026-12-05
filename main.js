@@ -20,12 +20,29 @@
       toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
       document.body.style.overflow = open ? 'hidden' : '';
     });
+    function closeMenu() {
+      overlay.classList.remove('open');
+      toggle.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    }
     overlay.querySelectorAll('a').forEach(function (a) {
-      a.addEventListener('click', function () {
-        overlay.classList.remove('open');
-        toggle.classList.remove('open');
-        toggle.setAttribute('aria-expanded', 'false');
-        document.body.style.overflow = '';
+      a.addEventListener('click', function (e) {
+        var url = new URL(a.href, location.href);
+        var samePage = url.origin === location.origin &&
+          url.pathname.replace(/index\.html$/, '') === location.pathname.replace(/index\.html$/, '');
+        var target = samePage && url.hash ? document.getElementById(url.hash.slice(1)) : null;
+        closeMenu();
+        if (!target) return; /* other pages, Instagram, WhatsApp: normal navigation */
+        /* iOS Safari: unlock the page first, then scroll to the section ourselves */
+        e.preventDefault();
+        requestAnimationFrame(function () {
+          requestAnimationFrame(function () {
+            var top = target.getBoundingClientRect().top + window.pageYOffset - (nav ? nav.offsetHeight : 0);
+            window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
+            if (history.replaceState) history.replaceState(null, '', url.hash);
+          });
+        });
       });
     });
   }

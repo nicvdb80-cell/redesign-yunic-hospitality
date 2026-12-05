@@ -26,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+SC:wght@300;400;500&family=Cormorant:ital,wght@0,400;0,500;1,400;1,500&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/style.css?v=20261203b">
+<link rel="stylesheet" href="/style.css?v=20261205">
 <link rel="stylesheet" href="/dining/dining.css?v=1.6">
 <script type="application/ld+json">
 {
@@ -72,6 +72,7 @@
         "itemListElement": [
           {
             "@type": "Offer",
+            "priceSpecification": {"@type": "PriceSpecification", "minPrice": 10000000, "priceCurrency": "IDR", "description": "Starting price for a minimum of 4 guests"},
             "itemOffered": {
               "@type": "Service",
               "name": "Private Chef Dining",
@@ -80,6 +81,7 @@
           },
           {
             "@type": "Offer",
+            "priceSpecification": {"@type": "PriceSpecification", "minPrice": 8000000, "priceCurrency": "IDR", "description": "Starting price for a minimum of 4 guests"},
             "itemOffered": {
               "@type": "Service",
               "name": "Rijsttafel",
@@ -181,7 +183,7 @@
       "name": "How much does a Yunic experience cost?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Pricing depends on the format, menu, ingredients, guest count and location. A minimum booking fee applies to private engagements. Canapé events are quoted according to the food selection and team required. Ask us for a proposal for your occasion."
+        "text": "Private chef dinners start from IDR 10 million and rijsttafel from IDR 8 million, each for a minimum of 4 guests. The final price depends on the menu, ingredients, guest count and location. Canapé events are quoted according to the food selection and team required. Ask us for a proposal for your occasion."
       }
     }
   ]
@@ -255,7 +257,7 @@
             <span class="menu-no">I</span>
             <h3>Private Chef Dining</h3>
             <p class="menu-desc">A restaurant experience at your own table.</p>
-            <span class="menu-price">For up to 10 guests · Minimum booking fee applies</span>
+            <span class="menu-price">From IDR 10 million · 4 to 10 guests</span>
           </div>
           <div class="menu-img"><img src="/dining/images/journey-tabledhote3.webp" width="900" height="1350" alt="Chef Nic, wearing the Yunic apron, finishing a plate with careful precision" loading="lazy" decoding="async"></div>
           <div class="face-front-foot"><span>Tap or hover for details</span></div>
@@ -280,7 +282,7 @@
             <span class="menu-no">II</span>
             <h3>Rijsttafel</h3>
             <p class="menu-desc">Put your feet under the table. Share the rest.</p>
-            <span class="menu-price">For up to 10 guests · Minimum booking fee applies</span>
+            <span class="menu-price">From IDR 8 million · 4 to 10 guests</span>
           </div>
           <div class="menu-img"><img src="/dining/images/journey-rijsttafel.webp" width="900" height="675" alt="A rijsttafel spread of many small Indonesian dishes shared at the table" loading="lazy" decoding="async"></div>
           <div class="face-front-foot"><span>Tap or hover for details</span></div>
@@ -449,7 +451,7 @@
         </details>
         <details class="rv">
           <summary>How much does a Yunic experience cost?</summary>
-          <p>Pricing depends on the format, menu, ingredients, guest count and location. A minimum booking fee applies to private engagements. Canap&eacute; events are quoted according to the food selection and team required. Ask us for a proposal for your occasion.</p>
+          <p>Private chef dinners start from IDR 10 million and rijsttafel from IDR 8 million, each for a minimum of 4 guests. The final price depends on the menu, ingredients, guest count and location. Canap&eacute; events are quoted according to the food selection and team required. Ask us for a proposal for your occasion.</p>
         </details>
       </div>
       <p class="rv faq-more"><a class="tlink" href="/dining/faq">All frequently asked questions <span>→</span></a></p>
@@ -500,7 +502,7 @@
   </div>
 </footer>
 
-<script src="/main.js?v=20261026"></script>
+<script src="/main.js?v=20261205"></script>
 <script src="/dining/dining.js?v=1.1"></script>
 </body>
 </html>
