@@ -785,3 +785,17 @@ h1,h2{text-wrap:balance;overflow-wrap:break-word}
 /* mobile menu: scrollable when taller than the screen; sections land below the fixed bar */
 .menu-overlay{overflow-y:auto;-webkit-overflow-scrolling:touch}
 section[id],footer[id]{scroll-margin-top:72px}
+
+/* phone menu: Experiences opens a list of the three experiences */
+.menu-overlay{justify-content:flex-start;padding-top:clamp(5.5rem,13vh,8rem);padding-bottom:3rem}
+.menu-overlay .menu-exp{
+  font:400 clamp(2.2rem,8vw,4rem)/1.25 var(--serif);color:var(--ink);text-align:left;
+  background:none;border:0;border-bottom:1px solid var(--line-soft);padding:1.1rem 0;width:100%;cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;
+  transform:translateY(20px);opacity:0;transition:all .6s var(--ease);
+}
+.menu-overlay.open .menu-exp{transform:none;opacity:1}
+.menu-overlay .menu-exp .menu-caret{font:300 1.6rem/1 var(--sans);color:var(--gold-deep);font-style:normal;transition:transform .3s var(--ease)}
+.menu-overlay .menu-exp[aria-expanded="true"] .menu-caret{transform:rotate(45deg)}
+.menu-overlay .menu-subs[hidden]{display:none}
+.menu-overlay .menu-subs a.menu-sub{transform:none;opacity:1}

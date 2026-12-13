@@ -275,3 +275,15 @@
     if (e.key === 'Escape') drops.forEach(function (d) { d.classList.remove('open'); if (d.contains(document.activeElement)) document.activeElement.blur(); });
   });
 })();
+
+/* phone menu: 'Experiences' opens the three experiences instead of jumping on the page */
+(function () {
+  var btn = document.querySelector('.menu-exp');
+  var subs = document.getElementById('menu-subs');
+  if (!btn || !subs) return;
+  btn.addEventListener('click', function () {
+    var open = btn.getAttribute('aria-expanded') !== 'true';
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    subs.hidden = !open;
+  });
+})();

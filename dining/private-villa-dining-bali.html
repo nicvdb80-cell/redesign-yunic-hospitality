@@ -99,7 +99,7 @@ details summary::-webkit-details-marker{display:none}
 .section h2{font-size:clamp(24px,2.8vw,36px);line-height:1.2;text-wrap:balance}
 </style>
 <link rel="stylesheet" href="/dining/article.css?v=1.2">
-<link rel="stylesheet" href="/dining/nav.css?v=1.1">
+<link rel="stylesheet" href="/dining/nav.css?v=1.2">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -166,11 +166,13 @@ details summary::-webkit-details-marker{display:none}
 </header>
 
 <div aria-hidden="true" class="menu-overlay">
-  <a href="/#experiences">Experiences <i>01</i></a>
+  <button type="button" class="menu-exp" aria-expanded="false" aria-controls="menu-subs">Experiences <i class="menu-caret" aria-hidden="true">+</i></button>
+<div class="menu-subs" id="menu-subs" hidden>
 <a class="menu-sub" href="/dining">Yunic Dining <i>→</i></a>
 <a class="menu-sub" href="/dive-and-dine">Yunic Dive &amp; Dine <i>→</i></a>
 <a class="menu-sub" href="/culinary">Yunic Culinary <i>→</i></a>
-  <a href="/#approach">Our Approach <i>02</i></a>
+</div>
+<a href="/#approach">Our Approach <i>02</i></a>
   <a href="/#about">About Us <i>03</i></a>
   <a href="https://www.instagram.com/yunichospitality/" target="_blank" rel="noopener">Follow Yunic <i>04</i></a>
   <a href="/dining#enquire">Plan Your Experience <i>↗</i></a>
@@ -208,6 +210,6 @@ details summary::-webkit-details-marker{display:none}
 <footer>
   <p>© Yunic Dining Bali &nbsp;·&nbsp; <a href="mailto:yunicfb@gmail.com">yunicfb@gmail.com</a> &nbsp;·&nbsp; <a href="https://wa.me/6281994807407">+62 819 9480 7407</a> &nbsp;·&nbsp; <a href="/dining">yunichospitality.com/dining</a></p>
 </footer>
-<script src="/main.js?v=20261205"></script>
+<script src="/main.js?v=20261214"></script>
 </body>
 </html>

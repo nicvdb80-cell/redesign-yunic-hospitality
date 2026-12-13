@@ -26,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+SC:wght@300;400;500&family=Cormorant:ital,wght@0,400;0,500;1,400;1,500&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/style.css?v=20261205">
+<link rel="stylesheet" href="/style.css?v=20261214">
 <link rel="stylesheet" href="/dining/dining.css?v=1.6">
 <script type="application/ld+json">
 {
@@ -216,11 +216,13 @@
 </header>
 
 <div aria-hidden="true" class="menu-overlay">
-  <a href="/#experiences">Experiences <i>01</i></a>
+  <button type="button" class="menu-exp" aria-expanded="false" aria-controls="menu-subs">Experiences <i class="menu-caret" aria-hidden="true">+</i></button>
+<div class="menu-subs" id="menu-subs" hidden>
 <a class="menu-sub" href="/dining">Yunic Dining <i>→</i></a>
 <a class="menu-sub" href="/dive-and-dine">Yunic Dive &amp; Dine <i>→</i></a>
 <a class="menu-sub" href="/culinary">Yunic Culinary <i>→</i></a>
-  <a href="/#approach">Our Approach <i>02</i></a>
+</div>
+<a href="/#approach">Our Approach <i>02</i></a>
   <a href="/#about">About Us <i>03</i></a>
   <a href="https://www.instagram.com/yunichospitality/" target="_blank" rel="noopener">Follow Yunic <i>04</i></a>
   <a href="#enquire">Plan Your Experience <i>↗</i></a>
@@ -502,7 +504,7 @@
   </div>
 </footer>
 
-<script src="/main.js?v=20261205"></script>
+<script src="/main.js?v=20261214"></script>
 <script src="/dining/dining.js?v=1.1"></script>
 </body>
 </html>
