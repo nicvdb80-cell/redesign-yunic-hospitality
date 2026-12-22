@@ -157,3 +157,4 @@
 }
 .dn .ig-link{color:var(--ink);border-bottom:1px solid var(--gold)}
 #where .eyebrow{margin-bottom:1.4rem}
+.dn .faq-list details p a{color:var(--ink);border-bottom:1px solid var(--gold)}
