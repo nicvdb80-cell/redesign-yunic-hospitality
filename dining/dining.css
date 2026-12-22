@@ -134,3 +134,10 @@
 .dn .back-text button.tlink{text-align:left}
 @media(max-width:920px){.dn .form input,.dn .form textarea{font-size:16px}}
 @media(max-width:480px){.dn .mc-eyebrow{padding-inline:1.6rem;line-height:1.6}}
+
+/* planning section */
+.dn .plan-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.8rem,3.5vw,3rem) clamp(2rem,5vw,4.5rem)}
+.dn .plan-grid>div{border-top:1px solid var(--line);padding-top:1.4rem}
+.dn .plan-grid h3{font:400 1.45rem/1.25 var(--serif);color:var(--ink);margin-bottom:.7rem}
+.dn .plan-grid p{max-width:52ch}
+@media(max-width:900px){.dn .plan-grid{grid-template-columns:1fr}}
