@@ -799,3 +799,15 @@ section[id],footer[id]{scroll-margin-top:72px}
 .menu-overlay .menu-exp[aria-expanded="true"] .menu-caret{transform:rotate(45deg)}
 .menu-overlay .menu-subs[hidden]{display:none}
 .menu-overlay .menu-subs a.menu-sub{transform:none;opacity:1}
+
+/* phone and tablet: comfortable tap areas */
+@media(hover:none),(max-width:920px){
+  .nav-toggle{min-width:44px;min-height:44px;align-items:center;justify-content:center}
+  .tlink{position:relative}
+  .tlink::before{content:"";position:absolute;inset:-11px -8px}
+  .t-dots button{position:relative}
+  .t-dots button::before{content:"";position:absolute;inset:-14px -6px}
+}
+
+/* phone menu sits under the top bar so its close button stays visible */
+.menu-overlay{z-index:990}

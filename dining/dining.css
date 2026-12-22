@@ -129,3 +129,8 @@
 .dn .mc-section + .mc-courses{margin-top:.6rem}
 .dn .md-cta{margin-top:1.6rem;display:inline-flex}
 .dn .menu-dialog{margin:auto;position:fixed;inset:0;height:fit-content}
+
+/* phone and tablet: 16px fields stop iPhones zooming in; long links wrap to the left */
+.dn .back-text button.tlink{text-align:left}
+@media(max-width:920px){.dn .form input,.dn .form textarea{font-size:16px}}
+@media(max-width:480px){.dn .mc-eyebrow{padding-inline:1.6rem;line-height:1.6}}
