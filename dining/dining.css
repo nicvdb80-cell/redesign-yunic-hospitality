@@ -155,3 +155,5 @@
   .dn .band img{position:static;display:block;width:100%;height:clamp(240px,62vw,460px);transform:none!important;object-position:50% 60%}
   .dn .band-inner{height:auto;padding-block:2.4rem 1rem}
 }
+.dn .ig-link{color:var(--ink);border-bottom:1px solid var(--gold)}
+#where .eyebrow{margin-bottom:1.4rem}
