@@ -61,6 +61,26 @@
       "source": "/gallery.html",
       "destination": "https://www.instagram.com/yunichospitality/",
       "permanent": false
+    },
+    {
+      "source": "/journey",
+      "destination": "/#about",
+      "permanent": false
+    },
+    {
+      "source": "/journey.html",
+      "destination": "/#about",
+      "permanent": false
+    },
+    {
+      "source": "/people-behind-the-plate",
+      "destination": "/#about",
+      "permanent": false
+    },
+    {
+      "source": "/people-behind-the-plate.html",
+      "destination": "/#about",
+      "permanent": false
     }
   ]
 }

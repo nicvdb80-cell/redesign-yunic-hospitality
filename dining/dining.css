@@ -144,3 +144,14 @@
 .dn .plan-grid--3{grid-template-columns:repeat(3,1fr)}
 .dn .plan-grid p a{border-bottom:1px solid var(--gold);color:var(--ink)}
 @media(max-width:900px){.dn .plan-grid--3{grid-template-columns:1fr}}
+
+/* card hint: tap on phones, hover on computers */
+.dn .on-touch{display:none}
+@media(hover:none),(max-width:900px){.dn .on-touch{display:inline}.dn .on-mouse{display:none}}
+/* phones: kitchen photo in full view, text underneath */
+@media(max-width:900px){
+  .dn .band{height:auto;min-height:0}
+  .dn .band::after{display:none}
+  .dn .band img{position:static;display:block;width:100%;height:clamp(240px,62vw,460px);transform:none!important;object-position:50% 60%}
+  .dn .band-inner{height:auto;padding-block:2.4rem 1rem}
+}

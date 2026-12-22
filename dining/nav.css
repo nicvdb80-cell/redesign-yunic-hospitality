@@ -123,3 +123,4 @@
 }
 @media(max-width:480px){.wa-btn{right:1rem;bottom:1rem;height:44px;padding:0 1rem}}
 @media print{.wa-btn,.music-toggle{display:none}}
+.hero .hero-price{color:#8A6D4B;font-weight:500}
