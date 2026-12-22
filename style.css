@@ -811,3 +811,13 @@ section[id],footer[id]{scroll-margin-top:72px}
 
 /* phone menu sits under the top bar so its close button stays visible */
 .menu-overlay{z-index:990}
+
+/* phone: readable text over photos, both faces in the story photo, eyebrow lines not touching */
+@media(max-width:900px){
+  .band:not(.pillar--dive)::after{background:linear-gradient(180deg,rgba(246,243,237,.86),rgba(246,243,237,.78))}
+  .pillar--dive::after{background:linear-gradient(180deg,rgba(246,243,237,.96) 0%,rgba(246,243,237,.9) 70%,rgba(246,243,237,.72) 100%)}
+  .story .duo-media .arch{aspect-ratio:4/3;border-radius:2px}
+  .story .duo-media .arch-frame{display:none}
+  .eyebrow{line-height:1.7}
+}
+.faq-more{margin-top:2.2rem}

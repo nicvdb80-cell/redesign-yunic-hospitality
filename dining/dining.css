@@ -141,3 +141,6 @@
 .dn .plan-grid h3{font:400 1.45rem/1.25 var(--serif);color:var(--ink);margin-bottom:.7rem}
 .dn .plan-grid p{max-width:52ch}
 @media(max-width:900px){.dn .plan-grid{grid-template-columns:1fr}}
+.dn .plan-grid--3{grid-template-columns:repeat(3,1fr)}
+.dn .plan-grid p a{border-bottom:1px solid var(--gold);color:var(--ink)}
+@media(max-width:900px){.dn .plan-grid--3{grid-template-columns:1fr}}

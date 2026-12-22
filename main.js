@@ -287,3 +287,68 @@
     subs.hidden = !open;
   });
 })();
+
+/* FAQ pop-up: links to /dining/faq open the questions over the current page.
+   The page itself stays available for search engines, new tabs and older browsers. */
+(function () {
+  'use strict';
+  if (!window.HTMLDialogElement || !window.fetch) return;
+  if (/\/dining\/faq(\.html)?$/.test(location.pathname)) return;
+  var dlg = null;
+  var css = '.faq-pop{width:min(760px,calc(100vw - 24px));max-width:none;height:min(86vh,900px);max-height:none;margin:auto;padding:0;border:1px solid rgba(164,135,96,.6);background:#F7F7F4;color:#252420;overflow:hidden}' +
+    '.faq-pop[open]{display:flex;flex-direction:column}.faq-pop::backdrop{background:rgba(37,36,32,.55)}' +
+    '.faq-pop-head{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.1rem 1.4rem;border-bottom:1px solid rgba(41,39,31,.16)}' +
+    '.faq-pop-head h2{font:400 1.6rem/1.2 "Cormorant SC",serif;color:#252420;margin:0}' +
+    '.faq-pop-x{width:44px;height:44px;flex:none;background:none;border:0;font:300 1.9rem/1 "DM Sans",sans-serif;color:#252420;cursor:pointer}' +
+    '.faq-pop-body{overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;padding:1.2rem 1.4rem 2rem}' +
+    '.faq-pop .faq-cat{font:500 .68rem/1.6 "DM Sans",sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#8A6D4B;margin:1.8rem 0 .3rem}' +
+    '.faq-pop .faq-group:first-child .faq-cat{margin-top:0}' +
+    '.faq-pop details{border-bottom:1px solid rgba(41,39,31,.16);padding:0}' +
+    '.faq-pop summary{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 0;font:400 1.2rem/1.3 "Cormorant SC",serif;color:#252420;cursor:pointer;list-style:none}' +
+    '.faq-pop summary::-webkit-details-marker{display:none}.faq-pop summary::after{content:"+";flex:none;font:300 1.3rem/1 "DM Sans",sans-serif;color:#8A6D4B}' +
+    '.faq-pop details[open] summary::after{content:"\\2013";transform:none}' +
+    '.faq-pop details p{font:400 1rem/1.7 "DM Sans",sans-serif;color:#56554F;margin:0 0 1.2rem;max-width:62ch}' +
+    '.faq-pop-foot{margin-top:1.8rem;font:400 1rem/1.6 "DM Sans",sans-serif;color:#56554F}.faq-pop-foot a{color:#252420;border-bottom:1px solid #A48760}';
+
+  function show() {
+    dlg.showModal();
+    document.documentElement.style.overflow = 'hidden';
+  }
+  function build(groups) {
+    var st = document.createElement('style');
+    st.textContent = css;
+    document.head.appendChild(st);
+    dlg = document.createElement('dialog');
+    dlg.className = 'faq-pop';
+    dlg.setAttribute('aria-labelledby', 'faq-pop-title');
+    dlg.innerHTML = '<div class="faq-pop-head"><h2 id="faq-pop-title">Questions, answered.</h2><button type="button" class="faq-pop-x" aria-label="Close questions">\u00d7</button></div><div class="faq-pop-body"></div>';
+    var body = dlg.querySelector('.faq-pop-body');
+    groups.forEach(function (g) { body.appendChild(document.importNode(g, true)); });
+    var foot = document.createElement('p');
+    foot.className = 'faq-pop-foot';
+    foot.innerHTML = 'Still have a question? <a href="https://wa.me/6281994807407" target="_blank" rel="noopener">WhatsApp us</a>. We reply personally.';
+    body.appendChild(foot);
+    dlg.addEventListener('click', function (e) {
+      if (e.target === dlg || e.target.closest('.faq-pop-x')) dlg.close();
+    });
+    dlg.addEventListener('close', function () { document.documentElement.style.overflow = ''; });
+    document.body.appendChild(dlg);
+    show();
+  }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    var u = new URL(a.href, location.href);
+    if (u.origin !== location.origin || !/^\/dining\/faq(\.html)?$/.test(u.pathname)) return;
+    e.preventDefault();
+    if (dlg) { show(); return; }
+    fetch(u.pathname).then(function (r) {
+      if (!r.ok) throw new Error('faq');
+      return r.text();
+    }).then(function (h) {
+      var groups = new DOMParser().parseFromString(h, 'text/html').querySelectorAll('.faq-group');
+      if (!groups.length) throw new Error('faq');
+      if (!dlg) build(Array.prototype.slice.call(groups)); else show();
+    }).catch(function () { location.href = a.href; });
+  });
+})();
