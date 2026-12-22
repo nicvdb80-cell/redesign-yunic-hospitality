@@ -143,9 +143,36 @@
   btn.innerHTML = '<span class="mt-bars" aria-hidden="true"><i></i><i></i><i></i></span>';
   document.body.appendChild(btn);
 
+  /* phones and tablets: the music control lives in the menu instead */
+  var mbtn = document.createElement('button');
+  mbtn.type = 'button';
+  mbtn.className = 'menu-music';
+  mbtn.innerHTML = 'Music <span>Off</span>';
+  var mfoot = document.querySelector('.menu-overlay .menu-foot');
+  if (mfoot) mfoot.parentNode.insertBefore(mbtn, mfoot);
+  mbtn.addEventListener('click', function () { btn.click(); });
+
+  /* WhatsApp button on every page; steps aside where contact details are on screen */
+  var wa = document.createElement('a');
+  wa.className = 'wa-btn';
+  wa.href = 'https://wa.me/6281994807407?text=' + encodeURIComponent('Hello Yunic, I would like to ask about ');
+  wa.target = '_blank';
+  wa.rel = 'noopener';
+  wa.setAttribute('aria-label', 'Chat with Yunic on WhatsApp');
+  wa.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-4 4v-4H4z"/></svg><span>WhatsApp</span>';
+  document.body.appendChild(wa);
+  var contactEl = document.querySelector('#enquire, #contact');
+  if (contactEl && 'IntersectionObserver' in window) {
+    new IntersectionObserver(function (en) {
+      wa.classList.toggle('is-away', en[en.length - 1].isIntersecting);
+    }, { rootMargin: '0px 0px -25% 0px' }).observe(contactEl);
+  }
+
   function reflect(playing) {
     btn.classList.toggle('is-playing', playing);
     btn.setAttribute('aria-pressed', playing ? 'true' : 'false');
+    mbtn.setAttribute('aria-pressed', playing ? 'true' : 'false');
+    mbtn.querySelector('span').textContent = playing ? 'On' : 'Off';
     btn.setAttribute('aria-label', playing ? 'Pause background music' : 'Play background music');
   }
 

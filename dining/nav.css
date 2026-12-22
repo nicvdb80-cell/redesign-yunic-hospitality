@@ -108,3 +108,18 @@
 
 /* phone menu sits under the top bar so its close button stays visible */
 .menu-overlay{z-index:990}
+
+/* WhatsApp button (all pages); music sits left on computers, in the menu on phones */
+.wa-btn,.wa-btn:visited{position:fixed;right:1.6rem;bottom:1.6rem;z-index:900;display:flex;align-items:center;gap:.55rem;height:48px;padding:0 1.15rem;border-radius:24px;border:1px solid rgba(247,247,244,.18);background:#252420;color:#F7F7F4;font:500 .8rem/1 'DM Sans',sans-serif;letter-spacing:.04em;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.18);transition:opacity .3s ease,transform .3s ease,visibility .3s}
+.wa-btn:hover{color:#F7F7F4;transform:translateY(-2px)}
+.wa-btn:focus-visible{outline:2px solid #A48760;outline-offset:3px}
+.wa-btn.is-away{opacity:0;visibility:hidden;transform:translateY(12px)}
+.music-toggle{right:auto;left:1.6rem}
+.menu-music{display:none}
+@media(max-width:1100px){
+  .music-toggle{display:none}
+  .menu-music{display:flex;justify-content:space-between;align-items:center;min-height:48px;margin-top:1.4rem;padding:0;border:0;background:none;color:#56554F;font:500 .95rem/1 'DM Sans',sans-serif;cursor:pointer}
+  .menu-music span{color:#8A6D4B}
+}
+@media(max-width:480px){.wa-btn{right:1rem;bottom:1rem;height:44px;padding:0 1rem}}
+@media print{.wa-btn,.music-toggle{display:none}}
