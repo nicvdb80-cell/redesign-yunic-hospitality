@@ -857,3 +857,9 @@ section[id],footer[id]{scroll-margin-top:72px}
   .home .offset-img{max-width:78%}
   .home .duo,.home .split,.home .approach{gap:1.6rem}
 }
+
+/* culinary collaborations */
+.page-hero .lede+.lede{margin-top:1.2rem}
+.cta-line{margin-top:2rem}
+.duo-body h2.second{margin-top:2.2rem}
+.page-hero .eyebrow{margin-bottom:1.4rem}
